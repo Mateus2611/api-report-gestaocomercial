@@ -38,7 +38,9 @@ public class SecurityConfig {
 
     private static final String[] PUBLIC_ENDPOINTS = {
             "/sync/**",
-            "/api/sync/**"
+            "/api/sync/**",
+            "/api/relatorios/sync/**",
+            "/*/sync/**"
     };
 
     private final SecurityFilter securityFilter;
